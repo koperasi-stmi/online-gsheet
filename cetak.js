@@ -192,7 +192,7 @@
       F.forEach(f => {   // saldo awal = saldo akhir di database dikurangi semua transaksi tahun itu
         const gerak = a.m[f] || Array(12).fill(0); let s = (Number(a.akhir[f]) || 0) - gerak.reduce((p, q) => p + q, 0);
         a.awal[f] = s;
-        for (let b = 0; b <= u; b++) { s += gerak[b]; if (f !== "sisa_pinjaman") a.bulan[b] += s; }
+        for (let b = 0; b <= u; b++) { s += gerak[b]; if (f !== "sisa_pinjaman" && !(f === "pokok" && !a.awal.pokok)) a.bulan[b] += s; }
         a.kini[f] = s;
       });
     });
