@@ -1,5 +1,5 @@
 /* Pengganti supabase-js: bentuk perintahnya sama, datanya dari Google Sheet lewat Apps Script. */
-const GS_URL = "TEMPEL_URL_WEB_APP_DI_SINI";
+const GS_URL = "https://script.google.com/macros/s/AKfycbxAH6eyrZGvoSTX3wh338cf0P4mFV02anV-Z5WxVgBZx_oQDlhFEbeeUOSPAJfeNW9W/exec";
 
 const db = (() => {
   const KUNCI = "gs-sesi", simpanan = new Map();
